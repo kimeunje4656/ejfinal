@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+a{
+text-decoration: none;
+
+
+}
+li{
+    list-style: none;
+}
+
+.flex{
+
+    display: flex;
+}
+
+.w_1920{
+    width: 1920px;
+    margin: 0 auto;
+}
